@@ -1,0 +1,125 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keamanan Cyber - Blog</title>
+  <style>
+    :root{
+      --bg:#0b0f14; --card:#0f1720; --accent:#00e676; --muted:#9aa5b1; --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#061018 0%, #07121a 100%);color:#e6eef7}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 36px;background:transparent}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#00ffa3);display:flex;align-items:center;justify-content:center;font-weight:700;color:#042028}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px}.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:48px 36px}
+.hero .lead{max-width:720px}
+h1{font-size:40px;line-height:1.05;margin:0 0 12px}
+p.lead{color:var(--muted);margin:0 0 20px}
+.cta{display:flex;gap:12px}
+.btn{padding:10px 16px;border-radius:10px;background:var(--accent);color:#031318;font-weight:600;border:none;cursor:pointer}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent)}
+
+.card{background:var(--card);border-radius:14px;padding:16px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+
+.hero-img{border-radius:12px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,0.5)}
+.hero-img img{display:block;width:100%;height:100%;object-fit:cover}
+
+main{padding:28px 36px;display:grid;grid-template-columns:1fr 320px;gap:28px}
+article{background:var(--glass);padding:18px;border-radius:12px}
+article h2{margin:0 0 10px;color:var(--accent)}
+.post-excerpt{color:var(--muted);line-height:1.6}
+
+aside .widget{margin-bottom:18px}
+footer{text-align:center;padding:24px;color:var(--muted)}
+
+/* responsive */
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;padding:28px}
+  main{grid-template-columns:1fr}
+  nav{display:none}
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">CY</div>
+      <div>
+        <div style="font-weight:700">Keamanan Cyber</div>
+        <div style="font-size:12px;color:var(--muted)">Tips, berita, dan panduan</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#">Beranda</a>
+      <a href="#">Artikel</a>
+      <a href="#">Tutorial</a>
+      <a href="#">Tentang</a>
+    </nav>
+  </header>  <section class="hero">
+    <div class="lead">
+      <h1>Pelajari & Lindungi: Dunia Keamanan Cyber</h1>
+      <p class="lead">Panduan praktis tentang privasi, enkripsi, keamanan jaringan, dan cara melindungi data pribadi Anda dari ancaman digital. Cocok untuk pemula hingga profesional.</p>
+      <div class="cta">
+        <button class="btn">Baca Artikel Terbaru</button>
+        <button class="btn ghost">Langganan Newsletter</button>
+      </div>
+      <div style="margin-top:18px;color:var(--muted);font-size:13px">Kategori populer: <strong style="color:var(--accent)">Privasi</strong>, <strong style="color:var(--accent)">VPN</strong>, <strong style="color:var(--accent)">Forensik</strong></div>
+    </div><div class="hero-img card">
+  <!-- GANTI src dengan link foto komputer pilihan Anda -->
+  <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Foto komputer" />
+</div>
+
+  </section>  <main>
+    <div>
+      <article class="card">
+        <h2>Artikel Terbaru</h2>
+        <div class="post-excerpt">
+          <h3>5 Langkah Dasar Mengamankan Akun Online</h3>
+          <p>Gunakan autentikasi dua faktor, manajer kata sandi, dan perbarui perangkat lunak secara berkala. Pelajari langkah-langkah praktis di artikel ini.</p>
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:12px 0">
+          <h3>Mengenal Enkripsi End-to-End</h3>
+          <p>Enkripsi menjaga pesan hanya dapat dibaca oleh pengirim dan penerima. Kami jelaskan cara kerjanya secara sederhana.</p>
+        </div>
+      </article><article class="card" style="margin-top:18px">
+    <h2>Tutorial Singkat</h2>
+    <ol style="color:var(--muted);line-height:1.8">
+      <li>Pasang VPN dan pilih server tepercaya</li>
+      <li>Aktifkan 2FA untuk semua akun kritis</li>
+      <li>Gunakan kata sandi panjang dan manajer kata sandi</li>
+    </ol>
+  </article>
+</div>
+
+<aside>
+  <div class="card widget">
+    <h3>Tentang Blog</h3>
+    <p style="color:var(--muted);font-size:14px">Sumber terpercaya untuk belajar keamanan digital, diperbarui tiap minggu.</p>
+  </div>
+
+  <div class="card widget">
+    <h3>Newsletter</h3>
+    <p style="color:var(--muted);font-size:14px">Masukkan email Anda untuk menerima tips keamanan tiap minggu.</p>
+    <input placeholder="Email Anda" style="width:100%;padding:10px;border-radius:8px;border:none;margin-top:8px;background:rgba(255,255,255,0.02);color:#e6eef7" />
+    <button class="btn" style="width:100%;margin-top:8px">Daftar</button>
+  </div>
+
+  <div class="card widget">
+    <h3>Tag Populer</h3>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+      <span style="background:rgba(255,255,255,0.03);padding:8px;border-radius:8px;color:var(--muted);font-size:13px">VPN</span>
+      <span style="background:rgba(255,255,255,0.03);padding:8px;border-radius:8px;color:var(--muted);font-size:13px">Enkripsi</span>
+      <span style="background:rgba(255,255,255,0.03);padding:8px;border-radius:8px;color:var(--muted);font-size:13px">Forensik</span>
+    </div>
+  </div>
+</aside>
+
+  </main>  <footer>
+    © 2025 Keamanan Cyber • Semua hak dilindungi
+  </footer>
+</body>
+</html>
